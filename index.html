@@ -1,0 +1,706 @@
+< !DOCTYPE
+html >
+< html
+lang = "ru" >
+< head >
+< meta
+charset = "UTF-8" >
+< meta
+name = "viewport"
+content = "width=device-width, initial-scale=1.0" >
+< title > BusinessLunch - доставка
+бизнес - ланчей
+в
+Москве < / title >
+< link
+rel = "preconnect"
+href = "https://fonts.googleapis.com" >
+< link
+rel = "preconnect"
+href = "https://fonts.gstatic.com"
+crossorigin >
+< link
+href = "https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+rel = "stylesheet" >
+< style >
+*{
+    box - sizing: border - box;
+}
+
+body
+{
+    font - family: 'Roboto', sans - serif;
+margin: 0;
+padding: 0;
+color:  # 333;
+line - height: 1.6;
+}
+
+/ *Шапка
+сайта * /
+header
+{
+    background - color:  # 2c3e50;
+        color: white;
+padding: 1
+rem
+0;
+position: sticky;
+top: 0;
+z - index: 100;
+}
+
+.header - content
+{
+    width: 90 %;
+max - width: 1200
+px;
+margin: 0
+auto;
+display: flex;
+justify - content: space - between;
+align - items: center;
+}
+
+h1
+{
+    margin: 0;
+font - weight: 700;
+font - size: 1.8
+rem;
+}
+
+nav
+ul
+{
+    list - style - type: none;
+display: flex;
+gap: 1.5
+rem;
+margin: 0;
+padding: 0;
+}
+
+nav
+a
+{
+    text - decoration: none;
+color: white;
+font - weight: 500;
+font - size: 1.1
+rem;
+transition: color
+0.3
+s;
+}
+
+nav
+a: hover
+{
+    color:  # e74c3c;
+}
+
+/ *Основной
+контент * /
+main
+{
+    width: 90 %;
+max - width: 1200
+px;
+margin: 2
+rem
+auto;
+}
+
+section
+{
+    margin - bottom: 3rem;
+padding: 1.5
+rem;
+border - radius: 8
+px;
+box - shadow: 0
+2
+px
+10
+px
+rgba(0, 0, 0, 0.1);
+}
+
+h2
+{
+    color:  # 2c3e50;
+        border - bottom: 2
+px
+solid  # e74c3c;
+padding - bottom: 0.5
+rem;
+margin - top: 0;
+}
+
+/ *О
+компании * /
+.about - company
+{
+    display: flex;
+flex - wrap: wrap;
+gap: 2
+rem;
+align - items: center;
+}
+
+.about - text
+{
+    flex: 1;
+min - width: 300
+px;
+}
+
+.about - image
+{
+    flex: 1;
+min - width: 300
+px;
+text - align: center;
+}
+
+.about - image
+img
+{
+    width: 100 %;
+max - width: 500
+px;
+height: auto;
+border - radius: 8
+px;
+box - shadow: 0
+4
+px
+8
+px
+rgba(0, 0, 0, 0.2);
+}
+
+/ *Преимущества * /
+.advantages
+ul
+{
+    padding - left: 1.5rem;
+font - size: 1.1
+rem;
+}
+
+.advantages
+li
+{
+    margin - bottom: 0.8rem;
+padding - left: 0.5
+rem;
+}
+
+/ *Популярные
+блюда * /
+table
+{
+    width: 100 %;
+border - collapse: collapse;
+margin - top: 1.5
+rem;
+}
+
+th, td
+{
+    padding: 12px 15px;
+text - align: left;
+border: 1
+px
+solid  # ddd;
+}
+
+th
+{
+    background - color:  # 2c3e50;
+        color: white;
+font - weight: 500;
+}
+
+tr: nth - child(even)
+{
+    background - color:  # f8f9fa;
+}
+
+tr: hover
+{
+    background - color:  # f1f1f1;
+}
+
+/ *Футер * /
+footer
+{
+    background - color: black;
+color: white;
+padding: 2
+rem
+0;
+}
+
+.footer - content
+{
+    width: 90 %;
+max - width: 1200
+px;
+margin: 0
+auto;
+}
+
+footer
+h3
+{
+    color:  # e74c3c;
+        margin - top: 0;
+}
+
+.contact - info
+{
+    display: flex;
+flex - wrap: wrap;
+gap: 2
+rem;
+}
+
+.contact - item
+{
+    flex: 1;
+min - width: 250
+px;
+}
+
+footer
+a
+{
+    color:  # e74c3c;
+        text - decoration: none;
+}
+
+footer
+a: hover
+{
+    text - decoration: underline;
+}
+
+.copyright
+{
+    text - align: center;
+margin - top: 2
+rem;
+padding - top: 1
+rem;
+border - top: 1
+px
+solid  # 444;
+color:  # aaa;
+font - size: 0.9
+rem;
+}
+
+/ *Адаптивность * /
+
+
+@media(max - width
+
+: 768
+px) {
+    .header - content
+{
+    flex - direction: column;
+text - align: center;
+gap: 1
+rem;
+}
+
+nav
+ul
+{
+    flex - wrap: wrap;
+justify - content: center;
+}
+
+h1
+{
+    font - size: 1.5rem;
+}
+
+section
+{
+    padding: 1rem;
+}
+}
+< / style >
+< / head >
+< body >
+< !-- Шапка
+сайта -->
+< header >
+< div
+
+
+class ="header-content" >
+
+< h1 > BusinessLunch - доставка
+бизнес - ланчей
+в
+Москве < / h1 >
+< nav >
+< ul >
+< li > < a
+href = "#" > Главная < / a > < / li >
+< li > < a
+href = "#" > Меню < / a > < / li >
+< li > < a
+href = "#" > Как
+заказать < / a > < / li >
+< li > < a
+href = "#contacts" > Контакты < / a > < / li >
+< / ul >
+< / nav >
+< / div >
+< / header >
+
+< !-- Основной
+контент -->
+< main >
+< !-- О
+компании -->
+< section
+id = "about" >
+< h2 > О
+нашей
+компании < / h2 >
+< div
+
+
+class ="about-company" >
+
+< div
+
+
+class ="about-text" >
+
+< p > BusinessLunch - это
+сервис
+доставки
+свежих
+и
+вкусных
+бизнес - ланчей
+для
+офисов
+по
+всей
+Москве.Мы
+работаем
+с
+2015
+года
+и
+за
+это
+время
+заслужили
+доверие
+более
+500
+компаний. < / p >
+< p > Наша
+миссия - обеспечить
+сотрудников
+качественным, полезным
+и
+вкусным
+питанием, чтобы
+повысить
+их
+продуктивность
+и
+улучшить
+самочувствие
+в
+течение
+рабочего
+дня. < / p >
+< p > Все
+блюда
+готовятся
+ежедневно
+из
+свежих
+продуктов
+на
+нашем
+собственном
+производстве, что
+гарантирует
+высокое
+качество
+и
+безопасность
+питания. < / p >
+< / div >
+< div
+
+
+class ="about-image" >
+
+< img
+src = "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80"
+alt = "Доставка бизнес-ланчей в офис" >
+< / div >
+< / div >
+< / section >
+
+< !-- Преимущества -->
+< section
+
+
+class ="advantages" >
+
+< h2 > Наши
+преимущества < / h2 >
+< ul >
+< li > < strong > Свежесть
+блюд: < / strong > Все
+блюда
+готовятся
+утром
+в
+день
+доставки
+из
+продуктов, поступивших
+от
+проверенных
+поставщиков. < / li >
+< li > < strong > Гибкое
+меню: < / strong > Возможность
+составления
+индивидуального
+меню
+для
+вашей
+компании
+с
+учетом
+предпочтений
+сотрудников. < / li >
+< li > < strong > Пунктуальность: < / strong > Гарантированная
+доставка
+ланчей
+к
+назначенному
+времени, что
+позволяет
+планировать
+обеденный
+перерыв. < / li >
+< li > < strong > Разнообразие: < / strong > Меню
+обновляется
+ежедневно, поэтому
+ваши
+сотрудники
+не
+устанут
+от
+однообразной
+пищи. < / li >
+< li > < strong > Экологичная
+упаковка: < / strong > Используем
+только
+биоразлагаемую
+упаковку, заботясь
+об
+окружающей
+среде. < / li >
+< / ul >
+< / section >
+
+< !-- Популярные
+блюда -->
+< section
+id = "popular" >
+< h2 > Самые
+популярные
+блюда < / h2 >
+< table >
+< thead >
+< tr >
+< th > Название
+блюда < / th >
+< th > Категория < / th >
+< th > Вес < / th >
+< th > Калорийность < / th >
+< th > Цена < / th >
+< / tr >
+< / thead >
+< tbody >
+< tr >
+< td > Курица
+терияки
+с
+овощами < / td >
+< td > Основное
+блюдо < / td >
+< td > 350
+г < / td >
+< td > 420
+ккал < / td >
+< td > 380 ₽ < / td >
+< / tr >
+< tr >
+< td > Салат
+"Цезарь"
+с
+курицей < / td >
+< td > Салат < / td >
+< td > 250
+г < / td >
+< td > 320
+ккал < / td >
+< td > 290 ₽ < / td >
+< / tr >
+< tr >
+< td > Томатный
+суп
+с
+базиликом < / td >
+< td > Суп < / td >
+< td > 300
+г < / td >
+< td > 210
+ккал < / td >
+< td > 250 ₽ < / td >
+< / tr >
+< tr >
+< td > Лосось
+на
+гриле
+с
+рисом < / td >
+< td > Основное
+блюдо < / td >
+< td > 380
+г < / td >
+< td > 480
+ккал < / td >
+< td > 450 ₽ < / td >
+< / tr >
+< tr >
+< td > Тыквенный
+крем - суп < / td >
+< td > Суп < / td >
+< td > 300
+г < / td >
+< td > 180
+ккал < / td >
+< td > 240 ₽ < / td >
+< / tr >
+< tr >
+< td > Греческий
+салат < / td >
+< td > Салат < / td >
+< td > 280
+г < / td >
+< td > 310
+ккал < / td >
+< td > 270 ₽ < / td >
+< / tr >
+< tr >
+< td > Паста
+Карбонара < / td >
+< td > Основное
+блюдо < / td >
+< td > 320
+г < / td >
+< td > 520
+ккал < / td >
+< td > 350 ₽ < / td >
+< / tr >
+< / tbody >
+< / table >
+< / section >
+< / main >
+
+< !-- Футер -->
+< footer
+id = "contacts" >
+< div
+
+
+class ="footer-content" >
+
+< h3 > Контакты < / h3 >
+< div
+
+
+class ="contact-info" >
+
+< div
+
+
+class ="contact-item" >
+
+< p > < strong > Адрес
+офиса: < / strong > < / p >
+< p > г.Москва, ул.Тверская, д.
+10, офис
+45 < / p >
+< / div >
+< div
+
+
+class ="contact-item" >
+
+< p > < strong > Телефоны: < / strong > < / p >
+< p > +7(495)
+123 - 45 - 67 < / p >
+< p > +7(495)
+765 - 43 - 21 < / p >
+< / div >
+< div
+
+
+class ="contact-item" >
+
+< p > < strong > Электронная
+почта: < / strong > < / p >
+< p > < a
+href = "mailto:order@businesslunch.ru" > order @ businesslunch.ru < / a > < / p >
+< / div >
+< div
+
+
+class ="contact-item" >
+
+< p > < strong > Режим
+работы: < / strong > < / p >
+< p > Пн - Пт: 8:00 - 20: 00 < / p >
+< p > Сб - Вс: 10:00 - 18: 00 < / p >
+< / div >
+< / div >
+< div
+
+
+class ="copyright" >
+
+< p > & copy;
+2023
+BusinessLunch - доставка
+бизнес - ланчей
+в
+Москве.Все
+права
+защищены. < / p >
+< / div >
+< / div >
+< / footer >
+< / body >
+< / html >
